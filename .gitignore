@@ -1,0 +1,16 @@
+# Скомпилированные файлы Java
+*.class
+out/
+target/
+
+# Файлы и папки IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+atlassian-ide-plugin.xml
+
+# Логи и временные файлы
+*.log
+*.tmp
+.DS_Store
